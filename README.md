@@ -180,11 +180,7 @@ Open a Pull Request.
 
 You can also report bugs or suggest new practical programs through GitHub Issues.
 
-👨‍💻 Author
 
-haloidaten
-
-GitHub: @haloidaten
 
 Repository: python-mca-codes
 
